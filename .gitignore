@@ -1,0 +1,17 @@
+# Environment & Secrets
+.env
+*.env.local
+
+# Backups & Logs
+backups/
+logs/
+*.log
+
+# Maven & IDE Build Artifacts
+target/
+.metadata/
+*.class
+
+# Frontend Build & Dependencies
+frontend/node_modules/
+frontend/dist/
